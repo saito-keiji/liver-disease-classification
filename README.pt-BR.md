@@ -156,8 +156,7 @@ Desenvolvido e testado com **Python 3.12**.
 ### Clone o repositório
 
 ```bash
-git clone https://github.com/your-username/liver-disease-classification.git
-cd liver-disease-classification
+git clone https://github.com/saito-keiji/liver-disease-classification.git
 ```
 
 ### Crie um ambiente virtual (recomendado)
@@ -217,6 +216,17 @@ Diversas extensões podem ser exploradas para ampliar este projeto, incluindo:
 - avaliar métricas de desempenho adicionais, como **ROC AUC** e **Precision-Recall AUC**;
 - validar os modelos em conjuntos de dados independentes (*validação externa*).
 
+## Autor
+
+**Marcelo Keiji Saito**
+
+- **GitHub:** https://github.com/saito-keiji
+- **ORCID:** https://orcid.org/0009-0006-6069-2549
+
 ## Licença
 
 Este projeto está licenciado sob a **Licença MIT**. Consulte o arquivo `LICENSE` para mais detalhes.
+
+## Considerações Finais
+
+Obrigado por visitar este repositório. Espero que este projeto seja útil para aprendizado, discussão ou inspiração. Sugestões e críticas construtivas são sempre bem-vindas.
